@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/png" href="./shopping-cart- icon.png">
+
+    <title>Shopping Cart</title>
+</head>
+<body>
+      <div class="wrapper">
+    <header>
+        <h1>Shopping Cart </h1>
+        <div class="search-box">
+            <input id="searchInput" type="text" placeholder="Search products...">
+        </div>
+    </header>
+
+    <!-- لیست محصولات -->
+    <main>
+      <section>
+        <div id="productsGrid" class="product-grid"></div>
+      </section>
+    </main>
+
+    <!-- سبد خرید  -->
+    <aside class="cart">
+      <h2>Shopping Cart</h2>
+      <div id="cartList" class="cart-list"></div>
+      <div id="cartEmpty" class="empty" hidden>Your Shopping cart is empty.</div>
+
+      <div class="total">Total: <span id="cartTotal">0</span> Afghani</div>
+
+      <div class="footer-actions">
+        <button id="checkoutBtn" class="button">Pay </button>
+        <button id="clearCartBtn" class="button clear">Clear Cart</button>
+  
+      </div>
+    </aside>
+  </div>
+  <!-- پیام اعلان اضافه شدن محصول -->
+    <div id="message" class="message" ></div>
+
+    <template id="productTemplate">
+<article class="card">
+<img alt="">
+<div class="prod-name"></div>
+<div class="price"></div>
+<div style="margin-top:8px"><button class="button add-btn"></button></div>
+</article>
+</template>
+
+
+<template id="cartItemTemplate">
+<div class="cart-item">
+<img alt="">
+<div style="flex:1">
+<div class="cart-name"></div>
+<div class="cart-price"></div>
+<div class="cart-subtotal"></div>
+</div>
+<div class="quantity-controls">
+<button class="small-btn dec">➖</button> <!-- دکمه کم کردن محصول-->
+<div class="cart-qty">1</div>
+<button class="small-btn inc">➕</button> <!-- دکمه اضافه کردن محصول-->
+</div>
+<button class="small-btn remove" title="remove">✖️</button> <!-- دکمه حذف محصول-->
+</div>
+</template>
+    
+<script src="./script.js"></script>
+</body>
+</html>
